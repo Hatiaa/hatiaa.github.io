@@ -1,0 +1,3 @@
+# Local-preview overrides (Windows has no ImageMagick `convert`). Not used by GitHub Actions.
+imagemagick:
+  enabled: false
