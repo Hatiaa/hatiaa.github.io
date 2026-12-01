@@ -52,3 +52,4 @@ My research interests lie broadly in **Network for AI**. I am currently focusing
 **Meituan**, Autonomous Delivery Department &nbsp; _Summer 2025_
 
 - Research intern on autonomous driving algorithms.
+- Our team received the Best Team Award of the internship program.
