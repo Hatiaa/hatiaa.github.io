@@ -1,7 +1,7 @@
 "SIGCOMM":
   url: https://conferences.sigcomm.org/
-  color: "#00369f"
+  color: "#4a5568"
 
 "ATC":
   url: https://www.sigops.org/
-  color: "#009f36"
+  color: "#4a5568"
